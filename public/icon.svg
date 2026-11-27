@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#18202C"/>
+  <rect x="32" y="32" width="448" height="448" rx="88" fill="#1E293B"/>
+  <!-- Architectural Blueprint Frame -->
+  <rect x="104" y="104" width="304" height="304" rx="28" stroke="#60A5FA" stroke-width="18" fill="#0F172A"/>
+  <!-- Interior Room Partition Walls -->
+  <path d="M104 256H272V408" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M272 104V196" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <!-- Door Swing Arc Accent -->
+  <path d="M272 256H348" stroke="#2563EB" stroke-width="14" stroke-linecap="round"/>
+  <path d="M348 256A76 76 0 0 0 272 180" stroke="#60A5FA" stroke-width="10" stroke-dasharray="14 12" stroke-linecap="round"/>
+  <!-- Highlighted Accent Room Square -->
+  <rect x="136" y="136" width="104" height="88" rx="10" fill="#2563EB"/>
+</svg>

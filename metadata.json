@@ -1,0 +1,6 @@
+{
+  "name": "Простор — Моделирование квартир 2D и 3D",
+  "description": "Интерактивное веб-приложение для проектирования и 3D-визуализации планировок квартир по точным размерам.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
